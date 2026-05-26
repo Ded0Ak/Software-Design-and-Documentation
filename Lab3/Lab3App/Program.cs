@@ -168,7 +168,7 @@ namespace HardwareStore
             if (customer.IsGuest)
             {
                 Console.Write("Enter name: ");
-                customer.Name = Console.ReadLine();
+            
                 Console.Write("Enter email: ");
                 customer.Email = Console.ReadLine();
             }
